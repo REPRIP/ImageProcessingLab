@@ -1,0 +1,5 @@
+{
+  "name": "Image Processor & Histogram Visualizer",
+  "description": "A comprehensive visualization tool for image point processing and histogram techniques, including Negative, Log, Gamma, Piecewise Linear, and Histogram Equalization.",
+  "requestFramePermissions": []
+}
